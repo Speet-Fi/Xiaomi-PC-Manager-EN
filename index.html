@@ -1,0 +1,387 @@
+<html>
+  <head>
+     <style>
+    /* Style for the hidden answer block */
+    .card--interactive .card__content {
+      display: none;
+      margin-top: 10px; /* Margin for the revealed content */
+    }
+
+    /* Style for the active (open) accordion element */
+    .card--interactive.active .card__content {
+      display: block;
+    }
+
+    /* (Optional) Add an arrow indicator to the title */
+    .card--interactive .card__title-area {
+      cursor: pointer; /* Change cursor to "hand" */
+      position: relative;
+    }
+    .card--interactive .card__title-area__icon::after {
+      content: ""; /* Down arrow symbol */
+      font-size: 0.8em;
+      margin-left: 8px;
+      transition: transform 0.3s ease;
+    }
+    .card--interactive.active .card__title-area__icon::after {
+      transform: rotate(180deg); /* Rotate the arrow when opening */
+    }
+  </style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>XiaomiPCManager EN</title>
+    <meta name="description" content="Xiaomi PC Manager">
+    <link rel="shortcut icon" href="//s01.mifile.cn/favicon.ico" type="image/x-icon">
+    <link href="https://font.sec.miui.com/font/css?family=MiSans:400,450:Chinese_Simplify,Latin&amp;display=swap" rel="stylesheet">
+    <meta name="next-head-count" content="6">
+    <link rel="preload" href="//notebook.cdn.pc.mi.com/notebook-fe--pc-mi-com-next/static/_next/static/css/649655f825755bb6.css" as="style" crossorigin="">
+    <link rel="stylesheet" href="//notebook.cdn.pc.mi.com/notebook-fe--pc-mi-com-next/static/_next/static/css/649655f825755bb6.css" crossorigin="" data-n-p="">
+    <noscript data-n-css=""></noscript>
+    <script defer="" crossorigin="" nomodule="" src="//notebook.cdn.pc.mi.com/notebook-fe--pc-mi-com-next/static/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js"></script>
+    <script src="//notebook.cdn.pc.mi.com/notebook-fe--pc-mi-com-next/static/_next/static/chunks/webpack-8edf63a94b44b486.js" defer="" crossorigin=""></script>
+    <script src="//notebook.cdn.pc.mi.com/notebook-fe--pc-mi-com-next/static/_next/static/chunks/framework-92a6492d48ff1913.js" defer="" crossorigin=""></script>
+    <script src="//notebook.cdn.pc.mi.com/notebook-fe--pc-mi-com-next/static/_next/static/chunks/main-710d668fc3396f74.js" defer="" crossorigin=""></script>
+    <script src="//notebook.cdn.pc.mi.com/notebook-fe--pc-mi-com-next/static/_next/static/chunks/pages/_app-ee276fea40a4b191.js" defer="" crossorigin=""></script>
+    <script src="//notebook.cdn.pc.mi.com/notebook-fe--pc-mi-com-next/static/_next/static/chunks/pages/pc-manager-help-853b63eeda6bcb7f.js" defer="" crossorigin=""></script>
+    <script src="//notebook.cdn.pc.mi.com/notebook-fe--pc-mi-com-next/static/_next/static/troKQlGmMlK7DnVcZcVqz/_buildManifest.js" defer="" crossorigin=""></script>
+    <script src="//notebook.cdn.pc.mi.com/notebook-fe--pc-mi-com-next/static/_next/static/troKQlGmMlK7DnVcZcVqz/_ssgManifest.js" defer="" crossorigin=""></script>
+  </head>
+  <body>
+    <div id="__next">
+      <div class="content">
+        <div class="title-area">
+          <div class="icon"></div>
+          <div class="title">Xiaomi PC Manager</div>
+        </div>
+        <a href="https://cdn.cnbj1.fds.api.mi-img.com/ota-packages/0ric_XiaomiSetup_master_4.5.0.2025_3394b43a.exe" class="d-btn disabled" id="downloadButton" download>
+          <img style="width:15px" src="//notebook.cdn.pc.mi.com/notebook-fe--pc-mi-com-next/static/_next/static/media/d.7cf6ddfb.svg" alt="">
+          <span>Download</span>
+        </a>
+        <div class="d-agreement">
+          <input type="checkbox" id="agreementCheckbox"> <!-- Added id -->
+          <label for="agreementCheckbox">To download, please read and agree to the <!-- Wrapped text in label for convenience -->
+            <a class="link" target="_blank" href="https://privacy.mi.com/PCManager/zh_CN/">"Privacy Policy"</a> and 
+            <a class="link" target="_blank" href="https://speet-fi.github.io/agreementstatement-en">"User Agreement"</a>.
+          </label>
+        </div>
+        <!-- 
+        <div class="d-agreement">
+          <input type="checkbox">To download, please read and agree to the <a class="link" target="_blank" href="https://privacy.mi.com/PCManager/zh_CN/">"Privacy Policy"</a> and <a class="link" target="_blank" href="https://pc.mi.com/agreement">"User Agreement"</a>.
+        </div>
+      -->
+        <div class="title-line"></div>
+        <div class="segment-title segment-title--first">Officially Supported Devices:</div>
+        <div>
+          <div class="card">
+            <div class="card__title-area">
+              <div class="card__title-area__icon card__title-area__icon--pc"></div>
+              <span class="card__title-area__title">Laptops</span>
+            </div>
+            <div class="card__content">
+              <div class="card__content_box">
+                <div class="content-left">
+                  <div class="model-item">REDMI Book Pro 16 2025</div>
+                  <div class="model-item">REDMI Book Pro 14 2025</div>
+                  <div class="model-item">Redmi Book Pro 16 2024</div>
+                  <div class="model-item">Redmi Book Pro 14 2024</div>
+                  <div class="model-item">Redmi Book Pro 15 2023 AMD Ryzen</div>
+                  <div class="model-item">Redmi Book Pro 15 2022</div>
+                  <div class="model-item">Redmi Book Pro 14 2022</div>
+                  <div class="model-item">Redmi Book Pro 15 2022 AMD Ryzen</div>
+                  <div class="model-item">Redmi Book Pro 14 2022 AMD Ryzen</div>
+                  <div class="model-item">RedmiBook Pro 14 AMD Ryzen</div>
+                </div>
+                <div class="content-mid">
+                  <div class="model-item">REDMI Book 16 2025</div>
+                  <div class="model-item">REDMI Book 14 2025</div>
+                  <div class="model-item">Redmi Book 16 2024</div>
+                  <div class="model-item">Redmi Book 14 2024</div>
+                  <div class="model-item">Redmi Book 14</div>
+                  <div class="model-item">Xiaomi Book Pro 14 OLED 2022 AMD Ryzen</div>
+                  <div class="model-item">Xiaomi Book Pro 14 OLED 2022</div>
+                  <div class="model-item">Xiaomi Book Pro 16 OLED 2022</div>
+                </div>
+                <div class="content-right">
+                  <div class="model-item">Redmi G Pro Gaming Laptop 2024</div>
+                  <div class="model-item">Redmi G Pro Gaming Laptop 2022 AMD Ryzen</div>
+                  <div class="model-item">Redmi G Pro Gaming Laptop 2022</div>
+                  <div class="model-item">Redmi G Gaming Laptop 2022 AMD Ryzen</div>
+                  <div class="model-item">Redmi G Gaming Laptop 2022</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card phone">
+            <div class="card__title-area">
+              <div class="card__title-area__icon card__title-area__icon--phone"></div>
+              <span class="card__title-area__title">Phones</span>
+            </div>
+            <div class="card__content">
+              <p class="card__content_p">The first devices started receiving the stable version in December 2023.</p>
+              <p class="card__content_p">Xiaomi 14 series (pre-installed in the firmware), Redmi K60 Ultra</p>
+              <div>
+                <p class="card__content_p card__content_more" id="more_content">The release plan will be announced later, stay tuned for updates in the <a href="https://web.vip.miui.com/page/info/mio/mio/detail?postId=42105346&amp;ref=miui_banner" target="_blank" rel="noopener noreferrer" class="card__content_link"> Xiaomi Community</a></p>
+                <p class="card__content_p next_line" style="display:none">* For the following models, some cross-device capabilities are still available. It is recommended to upgrade to the latest Hyper OS system according to the release plan for a better cross-device experience.</p>
+                <p class="card__content_p next_line" style="color:rgba(0, 0, 0, 0.5);display:none">Xiaomi 13 Ultra、Xiaomi 13 Pro、Xiaomi 13、Xiaomi MIX FOLD 2、Xiaomi 12S Ultra、Xiaomi 12S、Xiaomi 12S Pro、Xiaomi 12 Pro Dimensity、Xiaomi 12、Xiaomi 12 X、Xiaomi 12 Pro、Xiaomi MIX FOLD、MIX4、Xiaomi 11 Ultra、Xiaomi 11 Pro、Xiaomi 11、Xiaomi 10 Ultra Memorial Edition、Xiaomi 11 Lite、Xiaomi 10 Pro、 Xiaomi 10S、Xiaomi 10、Xiaomi 10 Youth Edition、Xiaomi 9 Pro 5G、Xiaomi 9、Redmi K60 Pro、Redmi K60、Redmi K60E、Redmi K40S、Redmi K50 Ultra、Redmi K50 Pro、Redmi K50 Gaming Edition、Redmi K50、Redmi K40 Gaming Enhanced Edition、 Redmi K40 Pro、Redmi K40、Redmi K30s Ultra Memorial Edition、Redmi K30 Ultra Memorial Edition、 Redmi K30 Pro、Redmi K30 5G 、Redmi K30i 5G、Redmi K30、Redmi 10X Pro、Redmi 10X 、Redmi Note 10 Pro、Redmi Note 9 Pro、Xiaomi Civi 3、Xiaomi Civi 2、Xiaomi Civi 1S、Redmi Note 12 Turbo、Redmi Note 12 Pro Speed Edition、Redmi Note 12 Pro、Redmi Note 12 Pro+、Redmi Note 12 Trend Edition、Redmi Note 12 Explorer Edition、Redmi Note 11 Pro、Redmi Note 11T Pro、Redmi Note 11T Pro+</p>
+              </div>
+              <p class="card__content_p card__content_link" id="op">More</p>
+            </div>
+          </div>
+          <div class="card pad">
+            <div class="card__title-area">
+              <div class="card__title-area__icon card__title-area__icon--pad"></div>
+              <span class="card__title-area__title">Tablets</span>
+            </div>
+            <div class="card__content">
+              <p class="card__content_p">Xiaomi Pad 6 Max 14</p>
+              <p class="card__content_p card__content_more" id="more_content_pad">Release dates for other models will be announced later. <a href="https://web.vip.miui.com/page/info/mio/mio/detail?postId=42105346&amp;ref=miui_banner" target="_blank" rel="noopener noreferrer" class="card__content_link">Xiaomi Community</a></p>
+              <p class="card__content_p next_line" style="display:none">* For the following models, some cross-device capabilities are still available. It is recommended to upgrade to the latest Hyper OS system according to the release plan for a better cross-device experience.</p>
+              <p class="card__content_p next_line" style="color:rgba(0, 0, 0, 0.5);display:none">Xiaomi Pad 5 、Xiaomi Pad 5 Pro 、Xiaomi Pad 5 Pro 5G、Xiaomi Pad 5 Pro 12.4、Xiaomi Pad 6、Xiaomi Pad 6 Pro</p>
+              <p class="card__content_p card__content_link" id="op_pad">More</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__title-area">
+              <div class="card__title-area__icon card__title-area__icon--earphone"></div>
+              <span class="card__title-area__title">Headphones</span>
+            </div>
+            <div class="card__content">Redmi Buds 5, Xiaomi FlipBuds Pro, Xiaomi Buds 3 Pro, Xiaomi Buds 3, Redmi AirDots 3 Pro, Xiaomi Buds 4 Pro, Redmi Buds 4 Pro, Redmi Buds 4, Redmi Buds 4 Harry Poter Edition, Xiaomi Buds 4</div>
+          </div>
+          <div class="card">
+            <div class="card__title-area">
+              <div class="card__title-area__icon card__title-area__icon--tv"></div>
+              <span class="card__title-area__title">TVs</span>
+            </div>
+            <div class="card__content">Xiaomi TV S Pro 65 Mini LED, Xiaomi TV S Pro 75 Mini LED, Xiaomi TV S Pro 85 Mini LED</div>
+          </div>
+        </div>
+        <div class="segment-title">How to Discover a Device</div>
+        <div class="link-area">
+          <div class="card">
+            <div class="card__title-area">
+              <div class="card__title-area__icon card__title-area__icon--phone"></div>
+              <span class="card__title-area__title">Phones</span>
+            </div>
+            <div class="card__content">
+              <div class="card__content__li">
+                <div class="card__content__li__index">1</div>
+                <div class="card__content__li__dot">.</div>
+                <div class="card__content__li__text">Ensure that both devices (this PC and the phone) have Bluetooth and Wi-Fi turned on, are logged into the same Xiaomi account, the phone screen is active, and the devices are close to each other.</div>
+              </div>
+              <div class="card__content__li">
+                <div class="card__content__li__index">2</div>
+                <div class="card__content__li__dot">.</div>
+                <div class="card__content__li__text">It is recommended to update the phone's system version to Xiaomi HyperOS 1.0 or higher.</div>
+              </div>
+              <div class="card__content__li">
+                <div class="card__content__li__index">3</div>
+                <div class="card__content__li__dot">.</div>
+                <div class="card__content__li__text">Ensure that the "Cross-Device Service" toggle is enabled on the phone in "Settings - Connectivity and Sharing".</div>
+              </div>
+            </div>
+          </div>
+          <div class="link-line"></div>
+          <div class="card">
+            <div class="card__title-area">
+              <div class="card__title-area__icon card__title-area__icon--pad"></div>
+              <span class="card__title-area__title">Tablets</span>
+            </div>
+            <div class="card__content">
+              <div class="card__content__li">
+                <div class="card__content__li__index">1</div>
+                <div class="card__content__li__dot">.</div>
+                <div class="card__content__li__text">Ensure that both devices (this PC and the tablet) have Bluetooth and Wi-Fi turned on, are logged into the same Xiaomi account, the tablet screen is active, and the devices are close to each other.</div>
+              </div>
+              <div class="card__content__li">
+                <div class="card__content__li__index">2</div>
+                <div class="card__content__li__dot">.</div>
+                <div class="card__content__li__text">It is recommended to update the tablet's system version to Xiaomi HyperOS 1.0 or higher.</div>
+              </div>
+              <div class="card__content__li">
+                <div class="card__content__li__index">3</div>
+                <div class="card__content__li__dot">.</div>
+                <div class="card__content__li__text">Ensure that the "Cross-Device Service" toggle is enabled on the tablet in "Settings - Connectivity and Sharing".</div>
+              </div>
+            </div>
+          </div>
+          <div class="link-line-horizontal"></div>
+          <div class="link-line-horizontal"></div>
+          <div class="card">
+            <div class="card__title-area">
+              <div class="card__title-area__icon card__title-area__icon--earphone"></div>
+              <span class="card__title-area__title">Headphones</span>
+            </div>
+            <div class="card__content">
+              <div class="card__content__li">
+                <div class="card__content__li__index">1</div>
+                <div class="card__content__li__dot">.</div>
+                <div class="card__content__li__text">Ensure that Bluetooth is enabled on this device.</div>
+              </div>
+              <div class="card__content__li">
+                <div class="card__content__li__index">2</div>
+                <div class="card__content__li__dot">.</div>
+                <div class="card__content__li__text">Ensure that the "Fast Headphone Connection" toggle on the Xiaomi PC Manager client settings page is enabled.</div>
+              </div>
+            </div>
+          </div>
+          <div class="link-line"></div>
+          <div class="card">
+            <div class="card__title-area">
+              <div class="card__title-area__icon card__title-area__icon--tv"></div>
+              <span class="card__title-area__title">TVs</span>
+            </div>
+            <div class="card__content">
+              <div class="card__content__li">
+                <div class="card__content__li__index">1</div>
+                <div class="card__content__li__dot">.</div>
+                <div class="card__content__li__text">Ensure that Bluetooth and Wi-Fi are enabled on this device, and it is connected to the same Wi-Fi network as the TV.</div>
+              </div>
+              <div class="card__content__li">
+                <div class="card__content__li__index">2</div>
+                <div class="card__content__li__dot">.</div>
+                <div class="card__content__li__text">Ensure that the wireless projection app on the TV is updated to version 1.9.57 or higher.</div>
+              </div>
+              <div class="card__content__li tip">Some Xiaomi TVs support wireless projection with configurable device discovery conditions and verification methods (path: Wireless Projection -> Projection Settings).</div>
+            </div>
+          </div>
+        </div>
+        <div class="segment-title">Other Frequently Asked Questions (FAQ)</div>
+        <div class="qa-area">
+          <div class="card card--interactive">
+            <div class="card__title-area">
+              <div class="card__title-area__icon"></div>
+              <span class="card__title-area__title">Q1. Cannot drag files from phone to PC?</span>
+            </div>
+            <div class="card__content">When screen mirroring, file dragging only works from the "Gallery", "File Manager", and "Notes" apps. Other applications are not yet supported.</div>
+          </div>
+          <div class="card card--interactive">
+            <div class="card__title-area">
+              <div class="card__title-area__icon"></div>
+              <span class="card__title-area__title">Q2. PC does not receive incoming calls from the phone?</span>
+            </div>
+            <div class="card__content">Check: Is "Call Sync" enabled in the phone's settings (HyperOS 1.0+).<br>Is Bluetooth active, are you logged into the same Xiaomi account, connected to the same Wi-Fi network.</div>
+          </div>
+          <div class="card card--interactive" id="nfc">
+            <div class="card__title-area">
+              <div class="card__title-area__icon"></div>
+              <span class="card__title-area__title">Q3. How to use NFC for instant access?</span>
+            </div>
+            <div class="card__content">
+              <div>To quickly start phone screen mirroring, tap the phone's NFC area to the corresponding zone on the laptop's touchpad. To transfer files (photos, videos, documents) to the computer, select them in the gallery or file manager and tap the pad.</div>
+              <br>
+              <div>Currently supported models: </div>Laptops: Redmi Book 14 (2023); <br>Phones: Xiaomi 13 Ultra, 12 Pro, 12S Pro, 12S Ultra, 12S, 12, Redmi K50 Ultra, K50G, K50, K50 Pro, 12 Pro Dimensity, K40S, 13 Pro, 13, MIX4, K60 Pro, K60, K60E, Mi 11 Ultra, 11, 11 Pro, 11 Lite 5G, K40, K40 Gaming Enhanced, K40 Pro, 12X, Mi 10S, MIX Fold 2, Note 12 Pro Speed, Civi 1S, Note 12 Pro, 12 Pro+, 12 Trend, 12 Explorer, Civi2, Note 11T Pro, 11T Pro+, Mi 10 Pro, 10, 10 Ultra, K30S Ultra Memorial, K30 Pro, MIX Fold, Note 12 Turbo. Required system app versions: Cross-Device Service — 14.4.0.0 and above, Cross-Platform Sync Service — 3.7.77.d and above, Xiaomi Connectivity Service — 2.14.107 and above, Gallery — 3.5.2.9 and above, File Manager — 4.4.5.7 and above.
+            </div>
+          </div>
+          <div class="card card--interactive">
+            <div class="card__title-area">
+              <div class="card__title-area__icon"></div>
+              <span class="card__title-area__title">Q4. How to open three windows in Mi Share Desktop?</span>
+            </div>
+            <div class="card__content">
+              <div>On the phone, open Mi Share Desktop and tap the icon below to open up to three windows.</div>
+              <div class="card__content__q4"></div>
+            </div>
+          </div>
+          <div class="card card--interactive">
+            <div class="card__title-area">
+              <div class="card__title-area__icon"></div>
+              <span class="card__title-area__title">Q5. How to find files on a phone or tablet from the computer?</span>
+            </div>
+            <div class="card__content">
+              <div>Enable global search on the phone, grant search permissions for "Files" and "Gallery". <br>To access AI search, select the "Enhanced AI Search" option.</div>
+              <div class="card__content__q5"></div>
+            </div>
+          </div>
+          <div class="card card--interactive">
+            <div class="card__title-area">
+              <div class="card__title-area__icon"></div>
+              <span class="card__title-area__title">Q6. Tablet does not connect to PC for remote control?</span>
+            </div>
+            <div class="card__content">
+              <div>Ensure the tablet and PC use the same Xiaomi account. <br>Update the "Remote Control" app on the tablet to version 5.1.1+. If the version is outdated, download and install the update manually. <br>Download for tablet: <a href="https://remotecontrol.xiaomi.com/download/apk/MFMi_Pad.5.1.4-release.apk" target="_blank" rel="noopener noreferrer" class="card__content_link">link</a>
+                <br>
+                <br>Supported models: <br>Laptops: Redmi Book Pro 14/16 (2024), REDMI Book Pro 14/16 (2025), REDMI Book 14/16 (2025), REDMI Book 14 2.8K (2025), REDMI Book 16 2.5K (2025), Redmi Book 14, Redmi Book 14 2024 (Gen13 2.1K), Redmi Book 14 2024, Redmi Book 16 2024, REDMI Book 14 2025 (AMD), REDMI Book 14 2025 (FHD+ 12th), REDMI Book 14 2025 (FHD+).<br>Tablets: Xiaomi Pad 6S Pro 12.4, Xiaomi Pad 7, REDMI K Pad series.
+              </div>
+            </div>
+          </div>
+          <div class="bottom_more_see">
+            <a href="https://hyperos.mi.com/continuity/abilities" target="_blank" rel="noopener noreferrer" class="card__content_link">https://hyperos.mi.com/continuity/abilities</a> Learn more about the Xiaomi HyperConnect ecosystem
+          </div>
+        </div>
+      </div>
+    </div>
+    <script id="__NEXT_DATA__" type="application/json" crossorigin="">
+      {
+        "props": {
+          "pageProps": {}
+        },
+        "page": "/pc-manager-help-ru",
+        "query": {},
+        "buildId": "troKQlGmMlK7DnVcZcVqz",
+        "assetPrefix": "//notebook.cdn.pc.mi.com/notebook-fe--pc-mi-com-next/static",
+        "nextExport": true,
+        "autoExport": true,
+        "isFallback": false,
+        "scriptLoader": []
+      }
+    </script>
+    <next-route-announcer>
+      <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;"></p>
+    </next-route-announcer>
+    <script>
+  document.addEventListener('DOMContentLoaded', function() {
+    // Find all clickable cards
+    const accordionItems = document.querySelectorAll('.card--interactive');
+
+    // Loop through each card and add a handler
+    accordionItems.forEach(function(item) {
+      // Attach click to the entire card title area
+      const titleArea = item.querySelector('.card__title-area');
+      titleArea.addEventListener('click', function() {
+        // Toggle the 'active' class on the parent .card--interactive element
+        item.classList.toggle('active');
+      });
+    });
+  });
+  document.addEventListener('DOMContentLoaded', function() {
+
+  // Find elements on the page
+  const checkbox = document.getElementById('agreementCheckbox');
+  const downloadButton = document.getElementById('downloadButton');
+
+  // Check if elements exist on the page (just in case)
+  if (!checkbox || !downloadButton) return;
+
+  // Function to update the button state
+  function updateButtonState() {
+    if (checkbox.checked) {
+      // If the checkbox is checked - make the button active
+      downloadButton.classList.remove('disabled');
+      // Make the button actually clickable
+      downloadButton.style.pointerEvents = 'auto';
+      downloadButton.style.opacity = '1'; // Make it brighter
+    } else {
+      // If the checkbox is unchecked - make the button inactive
+      downloadButton.classList.add('disabled');
+      // Make the button non-clickable and semi-transparent
+      downloadButton.style.pointerEvents = 'none';
+      downloadButton.style.opacity = '0.5';
+    }
+  }
+
+  // Assign an event handler for checkbox state change
+  checkbox.addEventListener('change', updateButtonState);
+
+  // Call the function immediately to set the correct state on page load
+  updateButtonState();
+
+  // (Optional) Handler for button click if additional actions are needed (e.g., analytics)
+  downloadButton.addEventListener('click', function() {
+    console.log('Downloading PC Manager...');
+    // You can add event sending to Google Analytics or other statistics here
+  });
+
+});
+</script>
+  </body>
+</html>
